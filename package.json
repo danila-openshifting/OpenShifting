@@ -1,0 +1,33 @@
+{
+  "name": "openshifting",
+  "productName": "OpenShifting",
+  "version": "1.4.0",
+  "description": "OpenShifting — local-first reality shifting companion: scripts, methods, journal, portals and sync. Works offline, syncs over LAN.",
+  "author": "OpenShifting contributors",
+  "license": "MIT",
+  "private": true,
+  "main": "electron/main.cjs",
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis portable"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "app.openshifting.desktop",
+    "files": [
+      "src/**",
+      "electron/**",
+      "build/**",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/icon.ico"
+    }
+  }
+}
